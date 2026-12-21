@@ -1,4 +1,4 @@
-# Kolkata LKG/K1 Admissions Directory — Deployment Guide
+# Kolkata UKG Admissions Directory — Deployment Guide
 
 ## Quick Summary
 
