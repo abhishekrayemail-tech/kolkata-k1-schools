@@ -1611,7 +1611,7 @@ Thank you for considering our request.
 <section class="section" id="directory">
   <div class="section-label">Full Directory — 100 Schools (Recalibrated)</div>
   <h2>Evidence‑Based Scored Directory</h2>
-  <p>SEN scores reviewed 22 Dec 2026 for all 100 schools with one rule. <strong>5</strong> = SEN department or inclusive-by-design school with staff and described support. <strong>4</strong> = published programme with special educators, or a team of them. <strong>3</strong> = at least one special educator listed, or a specific SEN claim still to be confirmed. <strong>2</strong> = no specific SEN evidence. <strong>1</strong> = none, and a competitive or backup school. Open a school to see the evidence and how it was checked. A low score means nothing was found, not that support is absent.</p>
+  <p>SEN scores were reset to one rule on 22 Dec 2026. 45 of the 100 schools have not been searched individually yet and are marked “Not individually checked”. <strong>5</strong> = SEN department or inclusive-by-design school with staff and described support. <strong>4</strong> = published programme with special educators, or a team of them. <strong>3</strong> = at least one special educator listed, or a specific SEN claim still to be confirmed. <strong>2</strong> = no specific SEN evidence. <strong>1</strong> = none, and a competitive or backup school. Open a school to see the evidence and how it was checked. A low score means nothing was found, not that support is absent.</p>
 
   <div style="display:flex; gap:1rem; flex-wrap:wrap; margin:1rem 0 0.5rem;">
     <div style="display:flex; align-items:center; gap:4px; font-size:0.75rem; color:var(--text-muted);">
@@ -1872,7 +1872,7 @@ Thank you for considering our request.
 
 <footer>
   <p><strong>Kolkata UKG Admissions Directory 2027–28 — v5 (age 5) + Tracker</strong></p>
-  <p style="margin-top:0.3rem;">100 schools (14 added 22 Dec 2026). SEN evidence reviewed 22 Dec 2026. Personal tracker with localStorage notes. Data: 24–26 Mar 2026.</p>
+  <p style="margin-top:0.3rem;">100 schools (14 added 22 Dec 2026). SEN scores reset to one rule 22 Dec 2026; 45 schools not yet individually checked. Personal tracker with localStorage notes. Data: 24–26 Mar 2026.</p>
   <p style="margin-top:0.3rem; color:var(--text-muted);">Scoring rule: CBSE mandatory disclosure SE ≠ SEN-friendly. A stated ethos or curriculum alone no longer earns SEN 3.</p>
 </footer>
 
@@ -1958,7 +1958,7 @@ const SEN = {
  },
  "The BSS School": {
   "basis": "none",
-  "text": "Says it is 'progressive and inclusive' without describing SEN support. Previously 3 for that wording. Girls only.",
+  "text": "Earlier notes mention ramps and accessible facilities, and the school says it is 'progressive and inclusive', but no SEN staff or programme found. Girls only.",
   "src": ""
  },
  "RP Goenka International School": {
@@ -1992,8 +1992,8 @@ const SEN = {
   "src": ""
  },
  "Birla High School": {
-  "basis": "searched",
-  "text": "Looked for a special educator or SEN page and found nothing published. That does not prove there is no support; ask.",
+  "basis": "earlier",
+  "text": "Earlier research note: a counsellor and a special educators' room for pupils with learning challenges. Nothing published was found in the Dec 2026 search; confirm. Boys only.",
   "src": ""
  },
  "MP Birla Foundation School": {
@@ -2037,8 +2037,8 @@ const SEN = {
   "src": ""
  },
  "Assembly of God Church School": {
-  "basis": "unchecked",
-  "text": "No SEN evidence on file. Not searched individually in the Dec 2026 review; ask the school.",
+  "basis": "earlier",
+  "text": "Earlier research note: a Special Unit since 1992 for children with dyslexia and learning disabilities, and an NIOS study centre that helps students rejoin mainstream classes. No source link was kept, so confirm it is still running and takes UKG-age children.",
   "src": ""
  },
  "DPS Newtown": {
@@ -2438,7 +2438,7 @@ const S=[
 {n:"Delhi Public School Ruby Park",a:"Kasba / EM Bypass",b:"CBSE",t:"Coed",adm:"Low",ac:5,se:3,ph:"033 71300258 / 9831001841",url:"dpskolkata.com",ev:"CBSE mandatory disclosure (1 SE listed)",no:"ONE SE for large JEE-focused school (142 JEE 2024); 100% pass X; confirm KG support"},
 {n:"South Point School",a:"R.N. Mukherjee Rd",b:"CBSE",t:"Coed",adm:"Low",ac:5,se:3,ph:"+91 33 2440 6208",url:"southpoint.ac.in",no:"SE in disclosure but extremely competitive; Nursery reg in June"},
 {n:"South Point High School",a:"Ballygunge Place",b:"CBSE",t:"Coed",adm:"Low",ac:5,se:3,ph:"033 2440 5115",url:"southpoint.ac.in",no:"Same group; 100% pass"},
-{n:"Birla High School",a:"Moira St + Mukundapur",b:"CBSE",t:"Coed",adm:"Low",ac:4,se:2,ph:"birlahighschool.com",url:"birlahighschool.com/admissions",no:"Est. 1941; traditional competitive; ≈₹1.42L 1st qtr"},
+{n:"Birla High School",a:"Moira St + Mukundapur",b:"CBSE",t:"Coed",adm:"Low",ac:4,se:3,ph:"birlahighschool.com",url:"birlahighschool.com/admissions",no:"Est. 1941; traditional competitive; ≈₹1.42L 1st qtr"},
 {n:"MP Birla Foundation School",a:"Behala",b:"CISCE",t:"Coed",adm:"Low",ac:4,se:2,ph:"033 24070000",url:"mpbfhsschool.com",no:"Est. 1988; James Long Sarani; 20:1 ratio; online admission portal; structured CISCE"},
 {n:"Modern High School for Girls",a:"Ballygunge",b:"CISCE",t:"Girls",adm:"Low",ac:4,se:2,ph:"admissions@mhsforgirls.edu.in",url:"mhsforgirls.edu.in",no:"₹7,500/mo; legacy; Girls-only; date-bound"},
 {n:"Sushila Birla Girls' School",a:"Moira Street",b:"CBSE",t:"Girls",adm:"Low",ac:4,se:4,ph:"sbgskolkata.ac.in",url:"sbgskolkata.ac.in/nursery",no:"Holistic Award; forms Jun-Aug; Girls-only"},
@@ -2447,7 +2447,7 @@ const S=[
 {n:"Don Bosco School (Park Circus)",a:"Park Circus",b:"CISCE",t:"Boys",adm:"Medium",ac:4,se:2,ph:"donboscoschool.in",url:"donboscoschool.in/admission",no:"Est. 1958; ≈₹7,260/mo; KG entry; Catholic priority"},
 {n:"Don Bosco Liluah",a:"Howrah",b:"CISCE",t:"Boys",adm:"Medium",ac:3,se:2,ph:"+91 33 2655 5431",url:"donboscoliluah.org",no:"Salesians; Howrah"},
 {n:"Garden High School",a:"Kasba / 700107",b:"CISCE",t:"Coed",adm:"Medium",ac:3,se:2,ph:"9830070770",url:"CISCE locator",no:"CISCE confirmed"},
-{n:"Assembly of God Church School",a:"Park Street / 700017",b:"CISCE",t:"Coed",adm:"Medium",ac:3,se:2,ph:"CISCE locator",url:"CISCE locator",no:"English strong; central"},
+{n:"Assembly of God Church School",a:"Park Street / 700017",b:"CISCE",t:"Coed",adm:"Medium",ac:3,se:3,ph:"CISCE locator",url:"CISCE locator",no:"English strong; central"},
 {n:"DPS Newtown",a:"New Town",b:"CISCE",t:"Coed",adm:"Medium",ac:3,se:3,ph:"98306 88888",url:"dpsnewtownkolkata.com",no:"JS-blocked page"},
 {n:"DPS Megacity",a:"Rajarhat / New Town",b:"CISCE",t:"Coed",adm:"High",ac:3,se:3,ph:"08065138333",url:"dpsmegacity.in",no:"See SEN evidence"},
 {n:"DPS Barasat",a:"Duttapukur",b:"CBSE",t:"Coed",adm:"High",ac:3,se:3,ph:"dpsbarasat.com",url:"dpsbarasat.com/admission",no:"KG via observation (no test) last cycle"},
@@ -2565,7 +2565,7 @@ const DATES = {
 "DPS Joka":{"classes": "PN,NUR,LKG,UKG,C1", "ukg": "UKG", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "open", "form": "Forms Playgroup–IX from 16 Jul 2026 (online + office)", "window": "2027-28 fee structure published", "next": "Apply at dpsjoka.com", "src": "dpsjoka.com"},
 "DPS South Kolkata":{"classes": "NUR,LKG,UKG", "ukg": "UKG", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "2027-28 UKG status not confirmed", "window": "No age-5 (UKG) notice found online", "next": "Call the office and ask: is there a UKG intake for 2027-28, and how many seats?", "src": "dpsjoka.com"},
 "Indus Valley World School":{"classes": "NUR,LKG,UKG", "ukg": "UKG (confirm name)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "2027-28 UKG status not confirmed", "window": "No age-5 (UKG) notice found online", "next": "Call the office and ask: is there a UKG intake for 2027-28, and how many seats?", "src": "Verify"},
-"Orchids International School":{"classes": "PN,NUR,LKG,UKG,C1", "ukg": "UKG (K2)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "2027-28 UKG status not confirmed", "window": "Chain with rolling intake; confirm 2027-28 seats at the New Town / Joka branch", "next": "Call 9999431999", "src": "orchids.edu.in"},
+"Orchids International School":{"classes": "PN,NUR,LKG,UKG,C1", "ukg": "UKG (K2)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "2027-28 UKG status not confirmed", "window": "Chain with rolling intake; confirm 2027-28 seats at the New Town / Joka branch", "next": "Call 9999431999", "src": "orchidsinternationalschool.com"},
 "Adamas International School":{"classes": "NUR,LKG,UKG", "ukg": "UKG (5+)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "2027-28 UKG status not confirmed", "window": "Admission period 'July onwards'; UKG fee schedule published", "next": "Call +91 83350 08844", "src": "adamasinternationalschool.com"},
 "Techno India Group Public School":{"classes": "PN,NUR,LKG,UKG,C1", "ukg": "Balvatika III / KG", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "2027-28 UKG status not confirmed", "window": "Bidhannagar branch lists UKG (KG) for 2027-28 on admission portals; another branch lists Balvatika III open 24 Aug 2026 – 31 Mar 2027", "next": "Call the office and ask: is there a UKG intake for 2027-28, and how many seats?", "src": "tigpublicschool.org"},
 "G.D. Goenka Public School":{"classes": "NUR,LKG,UKG,C1", "ukg": "UKG (Balvatika 3)", "age": "Born 1/4/2021 – 31/3/2022", "intake": "open", "form": "Online registration 2027-28 open (Nursery–IX, XI)", "window": "First-come-first-served for Balvatika, subject to seats; 7:30–11:30 am", "next": "Apply now at gdgkolkata.com", "src": "gdgkolkata.com/admission-guidelines"},
@@ -3001,7 +3001,7 @@ function toggleDetail(schoolName){
     const detailRow = document.createElement('tr');
     detailRow.className = 'detail-row';
     detailRow.setAttribute('data-school', schoolName);
-    detailRow.innerHTML = `<td colspan="${colCount}">${detailContent}</td>`;
+    detailRow.innerHTML = `<td colspan="${colCount}"><div style="position:sticky;left:0;width:${document.getElementById('mainTable').parentElement.clientWidth}px;box-sizing:border-box;">${detailContent}</div></td>`;
     targetRow.after(detailRow);
     detailRow.scrollIntoView({behavior:'smooth', block:'nearest'});
   } else if(targetCard){
