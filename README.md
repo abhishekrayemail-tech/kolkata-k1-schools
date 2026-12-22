@@ -5,7 +5,7 @@ A scored directory of 86 Kolkata schools for **UKG / age-5 admissions (session 2
 ## Features
 
 - **UKG intake status per school** — open now, vacancy only, closed, or not confirmed; the school's own name for the age-5 class (UKG, Upper KG, KG II, KG, Transition, Balvatika-3) and its age cut-off
-- **86 schools** scored on SEN Friendliness (1–5) and Academic Performance (1–5)
+- **111 schools** scored on SEN Friendliness (1–5) and Academic Performance (1–5)
 - **Evidence-based SEN scoring** with proof links (CIS SEN Dept page, Heritage 12 Special Educators, etc.)
 - **Admission window tracker** with dates, deadlines, and next-year planning reminders
 - **Personal notes tracker** — record your discussions, status, and follow-ups per school

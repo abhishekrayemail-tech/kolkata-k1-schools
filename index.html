@@ -853,7 +853,7 @@ footer {
 .detail-tab-content { display: none; }
 .detail-tab-content.active { display: flex; flex-wrap: wrap; gap: 1.2rem; }
 .detail-block {
-  flex: 1; min-width: 220px; background: var(--bg-card);
+  flex: 1; min-width: 220px; overflow-wrap: anywhere; background: var(--bg-card);
   border-radius: var(--radius-sm); padding: 0.9rem 1rem;
   border: 1px solid var(--border-light);
 }
@@ -1060,7 +1060,7 @@ footer {
     <h1 class="anim">Kolkata UKG Admissions Directory 2027–28</h1>
     <p class="lead anim d1">A comprehensive directory of schools across the Kolkata Metropolitan Area for <strong>UKG / age‑5</strong> admissions in the 2027–28 session (called UKG, Upper KG, KG II, KG, Transition, Balvatika‑3 or Sr KG depending on the school) — with a focused lens on <strong>early‑years pedagogy</strong> and <strong>inclusion / SEN</strong> (speech &amp; developmental needs).</p>
     <div class="hero-stats anim d2">
-      <div class="stat-chip"><span class="num">100</span><span class="label">Schools Scored</span></div>
+      <div class="stat-chip"><span class="num">111</span><span class="label">Schools Scored</span></div>
       <div class="stat-chip"><span class="num">5</span><span class="label">SEN Score Scale</span></div>
       <div class="stat-chip"><span class="num">7</span><span class="label">Board Types</span></div>
       <div class="stat-chip"><span class="num">6</span><span class="label">Clusters</span></div>
@@ -1076,7 +1076,7 @@ footer {
       <li><strong>Expect light readiness checks:</strong> UKG rounds are usually interactions, but some add simple tasks (Birla High: English, Number Work, Hindi/Bengali; DPS Megacity publishes a KG‑II syllabus).</li>
       <li><strong>Bring the current school's report:</strong> lateral entry usually needs the latest progress report and, later, a leaving/transfer certificate.</li>
       <li><strong>Inclusive by design:</strong> Akshar School (Mominpore) and Bloomingdale Academy (Kalikapur) were set up to teach children with and without special needs together; Calcutta Public School Bidhan Park opened an Inclusive Unit in 2026‑27.</li>
-      <li><strong>Mainstream with a special needs department:</strong> Apeejay School Salt Lake and Indus Valley World School. Orchids New Town promises individual plans and resource rooms, but names no special educator for the branch.</li>
+      <li><strong>Mainstream with a special needs department:</strong> Apeejay School Salt Lake, Indus Valley World School and Aditya Academy (Dum Dum, Barasat). Orchids New Town promises individual plans and resource rooms, but names no special educator for the branch.</li>
       <li><strong>Class 1 comes next:</strong> Class 1 needs 6+, so a child who is 5 in 2027‑28 enters Class 1 in 2028‑29. Class‑1‑only schools (Patha Bhavan, Future Foundation, Hare, Hindu) are for the next cycle.</li>
     </ul>
     <div style="margin-top:0.7rem;font-size:0.82rem;"><strong>🟢 UKG intake open now (<span id="ukgOpenCount">0</span>):</strong> <span style="color:var(--text-muted);">click a school to open its details</span></div>
@@ -1127,7 +1127,7 @@ footer {
         <span class="meta-chip">+91 33 2321 5151</span>
         <span class="meta-chip">SEN 5/5</span>
       </div>
-      <div class="status"><span class="status-dot unspecified"></span> UKG 2027–28 not confirmed — ask the school</div>
+      <div class="status"><span class="status-dot unspecified"></span> UKG: vacancy only — call and ask</div>
     </div>
 
     <div class="rec-card">
@@ -1140,7 +1140,7 @@ footer {
         <span class="meta-chip">ivws.org</span>
         <span class="meta-chip">SEN 5/5</span>
       </div>
-      <div class="status"><span class="status-dot unspecified"></span> UKG 2027–28 not confirmed — ask the school</div>
+      <div class="status"><span class="status-dot open"></span> Upper KG form open for 2027–28 — ask about reserved seats</div>
     </div>
 
     <div class="rec-card">
@@ -1237,14 +1237,14 @@ footer {
     <div class="rec-card">
       <span class="rank">12</span>
       <h4>The Newtown School, Kolkata</h4>
-      <span class="board-tag">Board: verify on site</span>
+      <span class="board-tag cbse">CBSE</span>
       <p>Runs Nursery to Class 1 with a <strong>UKG</strong> class (UKG fees published: ₹2,000 registration, ₹1.25L admission). Early‑years selection described as <strong>teacher assessment + parent interaction</strong> with orientation and schedule details. New Town location with potentially flexible intake.</p>
       <div class="meta-row">
         <span class="meta-chip">New Town, Kolkata</span>
         <span class="meta-chip">UKG offered</span>
         <span class="meta-chip">Teacher assessment model</span>
       </div>
-      <div class="status"><span class="status-dot unspecified"></span> UKG: confirm 2027–28 seats</div>
+      <div class="status"><span class="status-dot open"></span> UKG open for 2027–28 (registration since 8 Jul 2026)</div>
     </div>
 
   </div>
@@ -1338,7 +1338,7 @@ footer {
 <section class="section" id="calendar">
   <div class="section-label">Timeline</div>
   <h2>📅 Admission Deadline Calendar</h2>
-  <p>UKG (age 5) windows for the <strong>2027–28</strong> session across all 100 schools. Schools with an open UKG intake appear in the current month; closed rounds sit in the months they ran.</p>
+  <p>UKG (age 5) windows for the <strong>2027–28</strong> session across all 111 schools. Schools with an open UKG intake appear in the current month; closed rounds sit in the months they ran.</p>
 
   <div class="cal-status-board" id="calStatusBoard"></div>
 
@@ -1609,9 +1609,9 @@ Thank you for considering our request.
 
 <!-- DIRECTORY TABLE -->
 <section class="section" id="directory">
-  <div class="section-label">Full Directory — 100 Schools (Recalibrated)</div>
+  <div class="section-label">Full Directory — 111 Schools</div>
   <h2>Evidence‑Based Scored Directory</h2>
-  <p>SEN scores were reset to one rule on 22 Dec 2026. 45 of the 100 schools have not been searched individually yet and are marked “Not individually checked”. <strong>5</strong> = SEN department or inclusive-by-design school with staff and described support. <strong>4</strong> = published programme with special educators, or a team of them. <strong>3</strong> = at least one special educator listed, or a specific SEN claim still to be confirmed. <strong>2</strong> = no specific SEN evidence. <strong>1</strong> = none, and a competitive or backup school. Open a school to see the evidence and how it was checked. A low score means nothing was found, not that support is absent.</p>
+  <p>SEN scores were reset to one rule on 22 Dec 2026. 24 of the 111 schools have not been searched yet, and some others were covered only by a group search. The 24 are marked “Not checked yet”. <strong>5</strong> = SEN department or inclusive-by-design school with staff and described support. <strong>4</strong> = published programme with special educators, or a team of them. <strong>3</strong> = at least one special educator listed, or a specific SEN claim still to be confirmed. <strong>2</strong> = no specific SEN evidence. <strong>1</strong> = none, and a competitive or backup school. Open a school to see the evidence and how it was checked. A low score means nothing was found, not that support is absent.</p>
 
   <div style="display:flex; gap:1rem; flex-wrap:wrap; margin:1rem 0 0.5rem;">
     <div style="display:flex; align-items:center; gap:4px; font-size:0.75rem; color:var(--text-muted);">
@@ -1697,19 +1697,19 @@ Thank you for considering our request.
       <h4>New Town / Rajarhat</h4>
       <div class="areas">New Town · Rajarhat · Action Area I–III</div>
       <p>Growing cluster of newer schools; admissions can be more flexible. Modern campuses with technology-forward orientation.</p>
-      <div class="school-list">DPS Megacity, DPS Newtown, Orchids International, G.D. Goenka, The Newtown School, Sri Chaitanya Techno School, Narayana, Calcutta Public School (Baguiati)</div>
+      <div class="school-list">DPS Megacity, DPS Newtown, Orchids International, G.D. Goenka, The Newtown School, Sri Chaitanya Techno School, Narayana, Calcutta Public School (Baguiati), Aditya Academy (Rajarhat), IEM Public School, National English School, St. Joan's School Newtown, Newtown Daycare</div>
     </div>
     <div class="cluster-card" style="border-top-color:#6B3FA0;">
       <h4>Salt Lake / Sector Zones</h4>
       <div class="areas">Salt Lake Sector I–V · Lake Town · Ultadanga</div>
       <p>Accessible residential zone with a mix of CBSE and ICSE schools. Good metro connectivity.</p>
-      <div class="school-list">Hariyana Vidya Mandir (Sector-1), Frank Anthony Public School, Salt Lake Point School, Salt Lake School (CISCE), St. Joan's School, Apeejay School, Bhavan's Gangabux Kanoria (Class 1 entry)</div>
+      <div class="school-list">Hariyana Vidya Mandir (Sector-1), Frank Anthony Public School, Salt Lake Point School, Salt Lake School (CISCE), St. Joan's School, Apeejay School, Bhavan's Gangabux Kanoria (Class 1 entry), Salt Lake Shiksha Niketan, Sri Aurobindo Institute of Education</div>
     </div>
     <div class="cluster-card" style="border-top-color:#9A7209;">
       <h4>North Kolkata / Belgharia</h4>
       <div class="areas">Belgharia · Barrackpore · Shyamnagar</div>
       <p>Some established institutions and newer international schools. Longer commute from South Kolkata but typically lower fee ranges.</p>
-      <div class="school-list">Adamas International, Douglas Memorial, Starling International, Calcutta Public School (Bidhan Park), Sudhir Memorial Institute (Madhyamgram)</div>
+      <div class="school-list">Adamas International, Douglas Memorial, Starling International, Calcutta Public School (Bidhan Park), Sudhir Memorial Institute (Madhyamgram), Aditya Academy (Dum Dum, Barasat), Adamas World School</div>
     </div>
     <div class="cluster-card" style="border-top-color:#B83030;">
       <h4>Behala / South-West</h4>
@@ -1872,7 +1872,7 @@ Thank you for considering our request.
 
 <footer>
   <p><strong>Kolkata UKG Admissions Directory 2027–28 — v5 (age 5) + Tracker</strong></p>
-  <p style="margin-top:0.3rem;">100 schools (14 added 22 Dec 2026). SEN scores reset to one rule 22 Dec 2026; 45 schools not yet individually checked. Personal tracker with localStorage notes. Data: 24–26 Mar 2026.</p>
+  <p style="margin-top:0.3rem;">111 schools (25 added 22 Dec 2026). SEN scores reset to one rule 22 Dec 2026; 24 schools not yet checked. Personal tracker with localStorage notes. Data: 24–26 Mar 2026.</p>
   <p style="margin-top:0.3rem; color:var(--text-muted);">Scoring rule: CBSE mandatory disclosure SE ≠ SEN-friendly. A stated ethos or curriculum alone no longer earns SEN 3.</p>
 </footer>
 
@@ -1997,8 +1997,8 @@ const SEN = {
   "src": ""
  },
  "MP Birla Foundation School": {
-  "basis": "unchecked",
-  "text": "No SEN evidence on file. Not searched individually in the Dec 2026 review; ask the school.",
+  "basis": "searched",
+  "text": "Covered by a group search on 22 Dec 2026; nothing published was found. That does not prove there is no support; ask.",
   "src": ""
  },
  "Modern High School for Girls": {
@@ -2012,9 +2012,9 @@ const SEN = {
   "src": "https://sbgskolkata.ac.in/faculty"
  },
  "Shri Shikshayatan School": {
-  "basis": "unchecked",
-  "text": "No SEN evidence on file. Not searched individually in the Dec 2026 review; ask the school.",
-  "src": ""
+  "basis": "school",
+  "text": "School report for 2022-23: a special educator ran classes for children with special needs in Classes VI to IX. Nothing found for KG. Girls only.",
+  "src": "https://www.shrishikshayatanschool.com/assets/mandatorydisclosure/20241008_Final-MC-Report-from-May-22-to-June-23.pdf"
  },
  "Future Foundation School": {
   "basis": "school",
@@ -2037,9 +2037,9 @@ const SEN = {
   "src": ""
  },
  "Assembly of God Church School": {
-  "basis": "earlier",
-  "text": "Earlier research note: a Special Unit since 1992 for children with dyslexia and learning disabilities, and an NIOS study centre that helps students rejoin mainstream classes. No source link was kept, so confirm it is still running and takes UKG-age children.",
-  "src": ""
+  "basis": "school",
+  "text": "The school's site says a Special Unit for dyslexia and other learning disabilities opened in 1992 to help children rejoin mainstream classes. A directory listed Special Unit registration for 2025-26. Ask whether it takes KG-age children and children with autism.",
+  "src": "https://www.agcschools.edu.in/parkstreet/about-us/"
  },
  "DPS Newtown": {
   "basis": "directory",
@@ -2057,14 +2057,14 @@ const SEN = {
   "src": "https://dpsbarasat.com/"
  },
  "DPS Howrah": {
-  "basis": "unchecked",
-  "text": "No SEN evidence on file. Not searched individually in the Dec 2026 review; ask the school.",
+  "basis": "searched",
+  "text": "Covered by a group search on 22 Dec 2026; nothing published was found. That does not prove there is no support; ask.",
   "src": ""
  },
  "DPS Joka": {
-  "basis": "unchecked",
-  "text": "No SEN evidence on file. Not searched individually in the Dec 2026 review; ask the school.",
-  "src": ""
+  "basis": "searched",
+  "text": "A directory lists disabled-friendly facilities, but no special educator or programme was found.",
+  "src": "https://ezyschooling.com/school/delhi-public-school-joka-kolkata"
  },
  "DPS South Kolkata": {
   "basis": "unchecked",
@@ -2117,13 +2117,13 @@ const SEN = {
   "src": ""
  },
  "Army Public School Kolkata": {
-  "basis": "unchecked",
-  "text": "No SEN evidence on file. Not searched individually in the Dec 2026 review; ask the school.",
+  "basis": "searched",
+  "text": "Covered by a group search on 22 Dec 2026; nothing published was found. That does not prove there is no support; ask.",
   "src": ""
  },
  "National Public School Garia": {
-  "basis": "unchecked",
-  "text": "No SEN evidence on file. Not searched individually in the Dec 2026 review; ask the school.",
+  "basis": "searched",
+  "text": "Covered by a group search on 22 Dec 2026; nothing published was found. That does not prove there is no support; ask.",
   "src": ""
  },
  "Oxford House School": {
@@ -2132,13 +2132,13 @@ const SEN = {
   "src": ""
  },
  "St. Augustine's Day School": {
-  "basis": "unchecked",
-  "text": "No SEN evidence on file. Not searched individually in the Dec 2026 review; ask the school.",
+  "basis": "searched",
+  "text": "Covered by a group search on 22 Dec 2026; nothing published was found. That does not prove there is no support; ask.",
   "src": ""
  },
  "GEMS Akademia": {
-  "basis": "unchecked",
-  "text": "No SEN evidence on file. Not searched individually in the Dec 2026 review; ask the school.",
+  "basis": "searched",
+  "text": "Covered by a group search on 22 Dec 2026; nothing published was found. That does not prove there is no support; ask.",
   "src": ""
  },
  "Kendriya Vidyalaya (multiple)": {
@@ -2152,9 +2152,9 @@ const SEN = {
   "src": ""
  },
  "Bharatiya Vidya Bhavan": {
-  "basis": "directory",
-  "text": "A third-party profile says the school employs dedicated special educators; confirm with the school.",
-  "src": ""
+  "basis": "school",
+  "text": "The Bhavan's website reports teacher training on learning disabilities run by the school's own special educator.",
+  "src": "https://www.bhavans.info/about-bhavan/kendra-details.php?kendra_id=68"
  },
  "Julien Day School": {
   "basis": "searched",
@@ -2167,13 +2167,13 @@ const SEN = {
   "src": "https://adamasworldschool.org/inclusive-education/"
  },
  "St. Augustine's Shyamnagar": {
-  "basis": "unchecked",
-  "text": "No SEN evidence on file. Not searched individually in the Dec 2026 review; ask the school.",
+  "basis": "searched",
+  "text": "Covered by a group search on 22 Dec 2026; nothing published was found. That does not prove there is no support; ask.",
   "src": ""
  },
  "Bodhicariya Senior Secondary": {
-  "basis": "unchecked",
-  "text": "No SEN evidence on file. Not searched individually in the Dec 2026 review; ask the school.",
+  "basis": "searched",
+  "text": "Covered by a group search on 22 Dec 2026; nothing published was found. That does not prove there is no support; ask.",
   "src": ""
  },
  "Adamas International (IB wing)": {
@@ -2182,18 +2182,18 @@ const SEN = {
   "src": ""
  },
  "The Cambridge School Kolkata": {
-  "basis": "unchecked",
-  "text": "No SEN evidence on file. Not searched individually in the Dec 2026 review; ask the school.",
+  "basis": "searched",
+  "text": "Covered by a group search on 22 Dec 2026; nothing published was found. That does not prove there is no support; ask.",
   "src": ""
  },
  "Mount Litera Zee School": {
-  "basis": "unchecked",
-  "text": "No SEN evidence on file. Not searched individually in the Dec 2026 review; ask the school.",
+  "basis": "searched",
+  "text": "Covered by a group search on 22 Dec 2026; nothing published was found. That does not prove there is no support; ask.",
   "src": ""
  },
  "Delhi World Public School": {
-  "basis": "unchecked",
-  "text": "No SEN evidence on file. Not searched individually in the Dec 2026 review; ask the school.",
+  "basis": "searched",
+  "text": "Covered by a group search on 22 Dec 2026; nothing published was found. That does not prove there is no support; ask.",
   "src": ""
  },
  "La Martiniere for Boys": {
@@ -2252,13 +2252,13 @@ const SEN = {
   "src": ""
  },
  "Ruby Park Public School": {
-  "basis": "unchecked",
-  "text": "No SEN evidence on file. Not searched individually in the Dec 2026 review; ask the school.",
+  "basis": "searched",
+  "text": "Covered by a group search on 22 Dec 2026; nothing published was found. That does not prove there is no support; ask.",
   "src": ""
  },
  "Narayana School Newtown": {
-  "basis": "unchecked",
-  "text": "No SEN evidence on file. Not searched individually in the Dec 2026 review; ask the school.",
+  "basis": "searched",
+  "text": "Covered by a group search on 22 Dec 2026; nothing published was found. That does not prove there is no support; ask.",
   "src": ""
  },
  "Saini International School": {
@@ -2312,18 +2312,18 @@ const SEN = {
   "src": ""
  },
  "Kangaroo Kids International Preschool": {
-  "basis": "unchecked",
-  "text": "No SEN evidence on file. Not searched individually in the Dec 2026 review; ask the school.",
+  "basis": "searched",
+  "text": "Covered by a group search on 22 Dec 2026; nothing published was found. That does not prove there is no support; ask.",
   "src": ""
  },
  "Kidzee": {
-  "basis": "unchecked",
-  "text": "No SEN evidence on file. Not searched individually in the Dec 2026 review; ask the school.",
+  "basis": "searched",
+  "text": "Covered by a group search on 22 Dec 2026; nothing published was found. That does not prove there is no support; ask.",
   "src": ""
  },
  "EuroKids": {
-  "basis": "unchecked",
-  "text": "No SEN evidence on file. Not searched individually in the Dec 2026 review; ask the school.",
+  "basis": "searched",
+  "text": "Covered by a group search on 22 Dec 2026; nothing published was found. That does not prove there is no support; ask.",
   "src": ""
  },
  "Podar Jumbo Kids": {
@@ -2342,8 +2342,8 @@ const SEN = {
   "src": ""
  },
  "Little Millennium": {
-  "basis": "unchecked",
-  "text": "No SEN evidence on file. Not searched individually in the Dec 2026 review; ask the school.",
+  "basis": "searched",
+  "text": "Covered by a group search on 22 Dec 2026; nothing published was found. That does not prove there is no support; ask.",
   "src": ""
  },
  "Calcutta Public School (Bidhan Park)": {
@@ -2392,8 +2392,8 @@ const SEN = {
   "src": ""
  },
  "Birla Bharati": {
-  "basis": "unchecked",
-  "text": "No SEN evidence on file. Not searched individually in the Dec 2026 review; ask the school.",
+  "basis": "searched",
+  "text": "Covered by a group search on 22 Dec 2026; nothing published was found. That does not prove there is no support; ask.",
   "src": ""
  },
  "Sri Chaitanya Techno School New Town": {
@@ -2402,22 +2402,77 @@ const SEN = {
   "src": ""
  },
  "Bhavan's Gangabux Kanoria Vidyamandir": {
-  "basis": "directory",
-  "text": "A third-party profile says the school employs dedicated special educators; confirm with the school.",
-  "src": ""
+  "basis": "school",
+  "text": "The Bhavan's website reports teacher training on learning disabilities run by the school's own special educator.",
+  "src": "https://www.bhavans.info/about-bhavan/kendra-details.php?kendra_id=68"
  },
  "G.D. Birla Centre for Education": {
-  "basis": "unchecked",
-  "text": "No SEN evidence on file. Not searched individually in the Dec 2026 review; ask the school.",
+  "basis": "searched",
+  "text": "Covered by a group search on 22 Dec 2026; nothing published was found. That does not prove there is no support; ask.",
   "src": ""
  },
  "Sudhir Memorial Institute": {
+  "basis": "searched",
+  "text": "Covered by a group search on 22 Dec 2026; nothing published was found. That does not prove there is no support; ask.",
+  "src": ""
+ },
+ "Aditya Academy Senior Secondary (Dum Dum)": {
+  "basis": "school",
+  "text": "Special education page: trained special educators, need-based curriculum, modified syllabus and question papers, early intervention. Names autism, ADHD, cerebral palsy and learning difficulties. Gives no staff numbers and mentions no individual plans or resource room.",
+  "src": "https://adityaacademyseniorsecondary.com/special-education/"
+ },
+ "Aditya Academy Secondary (Barasat)": {
+  "basis": "school",
+  "text": "The group's special education page names the Barasat school: trained special educators, need-based curriculum, autism and ADHD named. No staff numbers given.",
+  "src": "https://adityaacademyseniorsecondary.com/special-education/"
+ },
+ "Aditya Academy (Rajarhat)": {
+  "basis": "school",
+  "text": "The group runs a special education programme and recruits special educators, but its page describes Dum Dum and Barasat. Ask whether Rajarhat has its own special educator.",
+  "src": "https://adityaacademyseniorsecondary.com/special-education/"
+ },
+ "Newtown Daycare (inclusive preschool)": {
+  "basis": "school",
+  "text": "Inclusive preschool for children with and without special needs, with therapy support, run with the non-profit Soulful Steps. Each child is evaluated and gets a customised curriculum.",
+  "src": "https://www.soulfulsteps.in/our-support/inclusive-pre-school-with-daycare"
+ },
+ "Tulipians Academy": {
+  "basis": "directory",
+  "text": "A 2026 job advert calls it an inclusive school and seeks RCI-certified special needs educators for children with autism and ADHD. Confirm with the school.",
+  "src": "https://in.indeed.com/q-special-education-teacher-l-kolkata,-west-bengal-jobs.html"
+ },
+ "IEM Public School": {
+  "basis": "searched",
+  "text": "Searched for a special educator or SEN page and found nothing published. Ask.",
+  "src": ""
+ },
+ "Nopany High": {
+  "basis": "directory",
+  "text": "A school profile lists inclusive education with care and counselling for special children. No special educator confirmed.",
+  "src": "https://www.schooldekho.org/details/nopany-high-260"
+ },
+ "Salt Lake Shiksha Niketan": {
+  "basis": "searched",
+  "text": "The site says its founder cared about bringing differently abled children into mainstream schooling, but describes no staff or programme.",
+  "src": "https://www.saltlakeshikshaniketan.org/"
+ },
+ "National English School (Rajarhat)": {
+  "basis": "searched",
+  "text": "Searched for a special educator or SEN page and found nothing published. Ask.",
+  "src": ""
+ },
+ "St. Joan's School Newtown": {
   "basis": "unchecked",
-  "text": "No SEN evidence on file. Not searched individually in the Dec 2026 review; ask the school.",
+  "text": "No SEN evidence on file. Not searched individually; ask the school.",
+  "src": ""
+ },
+ "Sri Aurobindo Institute of Education": {
+  "basis": "searched",
+  "text": "Searched for a special educator or SEN page and found nothing published. Ask.",
   "src": ""
  }
 };
-const SEN_BASIS = {school:'School\'s own site or document',press:'Press or education profile',directory:'Third-party listing — confirm with school',earlier:'Earlier check, not reconfirmed',searched:'Searched, nothing published found',none:'No SEN evidence found',unchecked:'Not individually checked'};
+const SEN_BASIS = {school:'School\'s own site or document',press:'Press or education profile',directory:'Third-party listing — confirm with school',earlier:'Earlier check, not reconfirmed',searched:'Searched, nothing published found',none:'No SEN evidence found',unchecked:'Not checked yet'};
 const S=[
 // === group 5 (original grouping; see se: for current score)
 {n:"Calcutta International School",a:"Anandapur",b:"IB + Cambridge",t:"Coed",adm:"High",ac:4,se:5,ph:"+91 7044499660",url:"calcuttais.edu.in/admissions",ev:"calcuttais.edu.in/student-support-services/sen-department/",no:"Dedicated SEN Dept page: evidence-based practices, universal design, peer neurodiversity awareness, parent sessions, IEP support. 1:8 ratio. Rolling admissions in past cycles."},
@@ -2442,24 +2497,24 @@ const S=[
 {n:"MP Birla Foundation School",a:"Behala",b:"CISCE",t:"Coed",adm:"Low",ac:4,se:2,ph:"033 24070000",url:"mpbfhsschool.com",no:"Est. 1988; James Long Sarani; 20:1 ratio; online admission portal; structured CISCE"},
 {n:"Modern High School for Girls",a:"Ballygunge",b:"CISCE",t:"Girls",adm:"Low",ac:4,se:2,ph:"admissions@mhsforgirls.edu.in",url:"mhsforgirls.edu.in",no:"₹7,500/mo; legacy; Girls-only; date-bound"},
 {n:"Sushila Birla Girls' School",a:"Moira Street",b:"CBSE",t:"Girls",adm:"Low",ac:4,se:4,ph:"sbgskolkata.ac.in",url:"sbgskolkata.ac.in/nursery",no:"Holistic Award; forms Jun-Aug; Girls-only"},
-{n:"Shri Shikshayatan School",a:"Lord Sinha Rd",b:"CBSE",t:"Girls",adm:"Medium",ac:4,se:2,ph:"+91 33 22821450 / 8100975564",url:"shrishikshayatanschool.com",no:"Est. 1954; NEET achiever; Girls-only"},
+{n:"Shri Shikshayatan School",a:"Lord Sinha Rd",b:"CBSE",t:"Girls",adm:"Medium",ac:4,se:3,ph:"+91 33 22821450 / 8100975564",url:"shrishikshayatanschool.com",no:"Est. 1954; NEET achiever; Girls-only"},
 {n:"Future Foundation School",a:"Regent Park",b:"CISCE",t:"Coed",adm:"High",ac:4,se:4,ph:"033 24116262 / 24116265",url:"sriaurobindoschools.org/tffs",no:"Ranked #2 Co-ed WB; NABET; ICSE; Sri Aurobindo; no transport"},
 {n:"Don Bosco School (Park Circus)",a:"Park Circus",b:"CISCE",t:"Boys",adm:"Medium",ac:4,se:2,ph:"donboscoschool.in",url:"donboscoschool.in/admission",no:"Est. 1958; ≈₹7,260/mo; KG entry; Catholic priority"},
 {n:"Don Bosco Liluah",a:"Howrah",b:"CISCE",t:"Boys",adm:"Medium",ac:3,se:2,ph:"+91 33 2655 5431",url:"donboscoliluah.org",no:"Salesians; Howrah"},
 {n:"Garden High School",a:"Kasba / 700107",b:"CISCE",t:"Coed",adm:"Medium",ac:3,se:2,ph:"9830070770",url:"CISCE locator",no:"CISCE confirmed"},
-{n:"Assembly of God Church School",a:"Park Street / 700017",b:"CISCE",t:"Coed",adm:"Medium",ac:3,se:3,ph:"CISCE locator",url:"CISCE locator",no:"English strong; central"},
+{n:"Assembly of God Church School",a:"Park Street / 700017",b:"CISCE",t:"Coed",adm:"Medium",ac:3,se:4,ph:"CISCE locator",url:"CISCE locator",no:"English strong; central"},
 {n:"DPS Newtown",a:"New Town",b:"CISCE",t:"Coed",adm:"Medium",ac:3,se:3,ph:"98306 88888",url:"dpsnewtownkolkata.com",no:"JS-blocked page"},
 {n:"DPS Megacity",a:"Rajarhat / New Town",b:"CISCE",t:"Coed",adm:"High",ac:3,se:3,ph:"08065138333",url:"dpsmegacity.in",no:"See SEN evidence"},
 {n:"DPS Barasat",a:"Duttapukur",b:"CBSE",t:"Coed",adm:"High",ac:3,se:3,ph:"dpsbarasat.com",url:"dpsbarasat.com/admission",no:"KG via observation (no test) last cycle"},
 {n:"DPS Howrah",a:"Domjur, Howrah",b:"CBSE",t:"Coed",adm:"Medium",ac:3,se:2,ph:"dpshowrah.in",url:"dpshowrah.in",no:"20:1; ≈₹1.67-1.72L"},
 {n:"DPS Joka",a:"Joka / Kanganberia",b:"CBSE",t:"Coed",adm:"Medium",ac:3,se:2,ph:"+91 77978 66021/22",url:"dpsjoka.com",no:"25:1; ≈₹1.26-1.51L; Playgroup-XII"},
 {n:"DPS South Kolkata",a:"Behala",b:"CBSE",t:"Coed",adm:"Medium",ac:2,se:2,ph:"+91 77978 66021",url:"dpsjoka.com",no:"Smaller; limited data"},
-{n:"Indus Valley World School",a:"Pancha Sayar",b:"CBSE",t:"Coed",adm:"High",ac:3,se:5,ph:"ivws.org",url:"ivws.org",no:"Child-friendly; EM Bypass"},
+{n:"Indus Valley World School",a:"Pancha Sayar",b:"CBSE",t:"Coed",adm:"High",ac:3,se:5,ph:"+91 98301 66042",url:"ivws.org",no:"Child-friendly; EM Bypass"},
 {n:"Orchids International School",a:"New Town / Joka",b:"CBSE",t:"Coed",adm:"High",ac:3,se:3,ph:"9999431999",url:"www.orchidsinternationalschool.com/kolkata-branches/new-town",no:"Chain — verify per campus; 12:1 (Joka)"},
 {n:"Adamas International School",a:"Belgharia / 700056",b:"CISCE",t:"Coed",adm:"High",ac:3,se:2,ph:"+91 8335008844",url:"adamasinternationalschool.com",no:"See SEN evidence"},
 {n:"Techno India Group Public School",a:"Salt Lake V / Garia",b:"CBSE",t:"Coed",adm:"High",ac:3,se:3,ph:"+91 9836127900 / 82408 82434",url:"tigpublicschool.org",ev:"schoolsuniverse.com (states 'inclusive, SEN eligible')",no:"forms Sep-Oct"},
 {n:"G.D. Goenka Public School",a:"New Town",b:"CBSE",t:"Coed",adm:"High",ac:3,se:2,ph:"gdgkolkata.com",url:"gdgkolkata.com/admission-guidelines",no:"First-come-first-served"},
-{n:"The Newtown School",a:"New Town",b:"Verify",t:"Coed",adm:"High",ac:3,se:3,ph:"School site",url:"ntskolkata.org",no:"Teacher assessment model; confirm board & SEN"},
+{n:"The Newtown School",a:"New Town",b:"CBSE",t:"Coed",adm:"High",ac:3,se:3,ph:"School site",url:"ntskolkata.org",no:"Teacher assessment model"},
 {n:"St. Paul's Mission School",a:"Scott Lane",b:"CISCE",t:"Coed",adm:"Medium",ac:3,se:2,ph:"9038044548 / 8232016670",url:"stpaulsmissionschoolkolkata.org",no:"≈₹61,600 Nursery"},
 {n:"Frank Anthony Public School",a:"Central / 700014",b:"CISCE",t:"Coed",adm:"Medium",ac:3,se:2,ph:"CISCE locator",url:"CISCE locator",no:"Est. 1965; ≈₹3,710/mo"},
 {n:"Salt Lake School",a:"Salt Lake / 700064",b:"CISCE",t:"Coed",adm:"Medium",ac:3,se:2,ph:"CISCE locator",url:"CISCE locator",no:"Salt Lake; metro accessible"},
@@ -2516,7 +2571,7 @@ const S=[
 {n:"Calcutta Public School (Bidhan Park)",a:"Bidhan Park, Baranagar",b:"CISCE",t:"Coed",adm:"Medium",ac:3,se:4,ph:"+91 92300 22011",url:"calcuttapublicschools.com/bidhan-park/admission-page",ev:"calcuttapublicschools.com/inclusive-education",no:"Added Dec 2026. New Inclusive Unit for students with special needs from 2026-27 (limited seats); inclusive-teaching staff training Sep 2025; Telegraph 'A School That Cares' award 2026. Ratings provisional."},
 {n:"Calcutta Public School (Kalikapur)",a:"Kalikapur, EM Bypass",b:"CISCE",t:"Coed",adm:"Medium",ac:3,se:3,ph:"+91 74394 98617",url:"calcuttapublicschools.com",ev:"calcuttapublicschools.com/inclusive-education",no:"Added Dec 2026. Group runs an inclusive-education support hub; the named Inclusive Unit is at Bidhan Park — confirm what Kalikapur offers. Ratings provisional."},
 {n:"Calcutta Public School (Baguiati)",a:"Aswini Nagar, Baguiati",b:"CISCE",t:"Coed",adm:"Medium",ac:3,se:1,ph:"calcuttapublicschool.in",url:"calcuttapublicschool.in",no:"Added Dec 2026. Close to New Town"},
-{n:"Akshar School",a:"Mominpore / Diamond Harbour Rd",b:"CISCE (+NIOS)",t:"Coed",adm:"Medium",ac:3,se:5,ph:"aksharschool.org",url:"aksharschool.org",ev:"educationworld.in/akshar-school-kolkata-2/",no:"Added Dec 2026. Inclusive from day one (1998): mission to mainstream children with special needs; individual goals for SEN students; NIOS route if the ICSE board doesn't suit. Ratings provisional."},
+{n:"Akshar School",a:"Mominpore / Diamond Harbour Rd",b:"CISCE (+NIOS)",t:"Coed",adm:"Medium",ac:3,se:5,ph:"033 2449 2810",url:"aksharschool.org",ev:"educationworld.in/akshar-school-kolkata-2/",no:"Added Dec 2026. Inclusive from day one (1998): mission to mainstream children with special needs; individual goals for SEN students; NIOS route if the ICSE board doesn't suit. Ratings provisional."},
 {n:"Bloomingdale Academy High School",a:"Hussainpur / Kalikapur",b:"WBBSE + Cambridge",t:"Coed",adm:"High",ac:2,se:5,ph:"bloomingdaleintl.com",url:"bloomingdaleintl.com",ev:"obeta.ttef.in (Telegraph Edugraph)",no:"Added Dec 2026. Inclusive by design: shadow teachers in class; about 65 in 100 students have a disability. Some parents find it less competitive. Ratings provisional."},
 {n:"Hariyana Vidya Mandir",a:"Salt Lake Sector I",b:"CBSE",t:"Coed",adm:"Medium",ac:3,se:2,ph:"7003056110 / 033 2334 2404",url:"admissiontree.in/schools/HVM",no:"See SEN evidence"},
 {n:"Apeejay School Salt Lake",a:"Salt Lake Sector II",b:"CBSE",t:"Coed",adm:"Medium",ac:3,se:5,ph:"+91 33 2321 5151",url:"saltlake.apeejayschool.in",no:"See SEN evidence"},
@@ -2526,7 +2581,19 @@ const S=[
 {n:"Sri Chaitanya Techno School New Town",a:"New Town Action Area I",b:"CBSE",t:"Coed",adm:"High",ac:3,se:1,ph:"srichaitanyaschool.net",url:"srichaitanyaschool.net",no:"Added Dec 2026. Chain school focused on competitive-exam prep"},
 {n:"Bhavan's Gangabux Kanoria Vidyamandir",a:"Salt Lake Sector III",b:"CBSE",t:"Coed",adm:"Low",ac:4,se:3,ph:"033 2335 1249",url:"bhavansgkvidyamandir.edu.in",no:"Added Dec 2026. Premier Salt Lake CBSE school; starts at Class 1. Ratings provisional."},
 {n:"G.D. Birla Centre for Education",a:"Ranikuthi / Tollygunge",b:"CISCE",t:"Girls",adm:"Medium",ac:4,se:2,ph:"ashokhall.org/gd-birla",url:"ashokhall.org/gd-birla/admissions",no:"Added Dec 2026. Ashok Hall group. Listed as girls' school by some directories and co-ed by others — confirm for a boy. Ratings provisional."},
-{n:"Sudhir Memorial Institute",a:"Madhyamgram",b:"CBSE",t:"Coed",adm:"Medium",ac:3,se:2,ph:"sudhirmemorialinstitute.com",url:"sudhirmemorialinstitute.com",no:"Added Dec 2026. Panchajanya Trust; the SMI group writes publicly about inclusive classrooms — ask what support exists. Ratings provisional."}
+{n:"Sudhir Memorial Institute",a:"Madhyamgram",b:"CBSE",t:"Coed",adm:"Medium",ac:3,se:2,ph:"sudhirmemorialinstitute.com",url:"sudhirmemorialinstitute.com",no:"Added Dec 2026. Panchajanya Trust; the SMI group writes publicly about inclusive classrooms — ask what support exists. Ratings provisional."},
+// === Added 22 Dec 2026 (round 3) — ac:0 = not rated ===
+{n:"Aditya Academy Senior Secondary (Dum Dum)",a:"Jessore Road, Dum Dum",b:"CBSE",t:"Coed",adm:"Medium",ac:0,se:4,ph:"+91 83369 98663",url:"adityaacademyseniorsecondary.com",no:"Added Dec 2026 (round 3). Academic level not rated yet. Nursery to Class 12."},
+{n:"Aditya Academy Secondary (Barasat)",a:"Kadambagachi, Barasat",b:"CBSE",t:"Coed",adm:"Medium",ac:0,se:4,ph:"See school site",url:"adityaacademygroupofschools.com",no:"Added Dec 2026 (round 3). Academic level not rated yet. Day and residential."},
+{n:"Aditya Academy (Rajarhat)",a:"Anandalok, Bablatala, Rajarhat",b:"CBSE",t:"Coed",adm:"Medium",ac:0,se:3,ph:"See school site",url:"adityaacademygroupofschools.com",no:"Added Dec 2026 (round 3). Academic level not rated yet. Closest Aditya campus to New Town."},
+{n:"Newtown Daycare (inclusive preschool)",a:"CE Block, Action Area 1C, New Town",b:"Preschool",t:"Coed",adm:"High",ac:0,se:4,ph:"+91 89811 57417",url:"www.newtowndaycare.com",no:"Added Dec 2026 (round 3). Academic level not rated yet. Takes ages 1.8 to 5, so it is a bridge or after-school support option, not a UKG school."},
+{n:"Tulipians Academy",a:"Ballygunge Circular Road",b:"Verify",t:"Coed",adm:"Verify",ac:0,se:3,ph:"Verify",url:"Verify",no:"Added Dec 2026 (round 3). Academic level not rated yet. Class range and board not confirmed."},
+{n:"IEM Public School",a:"Salt Lake / New Town / Megacity",b:"CBSE + CISCE",t:"Coed",adm:"High",ac:0,se:2,ph:"See school site",url:"iemps.edu.in",no:"Added Dec 2026 (round 3). Academic level not rated yet. New Town and Megacity run Play Group to VII; Salt Lake goes to XII."},
+{n:"Nopany High",a:"Jorasanko",b:"CISCE",t:"Coed",adm:"Medium",ac:0,se:3,ph:"See school site",url:"Verify",no:"Added Dec 2026 (round 3). Academic level not rated yet. About 70 years old."},
+{n:"Salt Lake Shiksha Niketan",a:"Mahisbathan, near Sector V",b:"CBSE",t:"Coed",adm:"High",ac:0,se:2,ph:"See school site",url:"www.saltlakeshikshaniketan.org",no:"Added Dec 2026 (round 3). Academic level not rated yet. LKG to XII. Aims to keep fees low."},
+{n:"National English School (Rajarhat)",a:"Kalaberia, Rajarhat",b:"CISCE (confirm)",t:"Coed",adm:"High",ac:0,se:2,ph:"Verify",url:"Verify",no:"Added Dec 2026 (round 3). Academic level not rated yet. Nursery to XII. A directory names two different boards; confirm."},
+{n:"St. Joan's School Newtown",a:"Narayanpur, Rajarhat",b:"CISCE or CBSE (directories disagree)",t:"Coed",adm:"High",ac:0,se:2,ph:"Verify",url:"Verify",no:"Added Dec 2026 (round 3). Academic level not rated yet. Separate campus from St. Joan's in Salt Lake Sector III."},
+{n:"Sri Aurobindo Institute of Education",a:"CL Block, Salt Lake Sector II",b:"CISCE",t:"Coed",adm:"Medium",ac:0,se:2,ph:"See school site",url:"sriaurosaltlake.com",no:"Added Dec 2026 (round 3). Academic level not rated yet. Lower Nursery to XII."}
 ];
 
 // === UKG (AGE 5) ADMISSIONS LOOKUP — session 2027-28, researched 21-22 Dec 2026 ===
@@ -2557,19 +2624,19 @@ const DATES = {
 "Don Bosco School (Park Circus)":{"classes": "LKG,UKG,C1", "ukg": "UKG (entry is Lower KG)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "vacancy", "form": "No published UKG intake", "window": "Catholic minority institution; entry at Lower KG and Class I", "next": "Ask for a UKG vacancy; next regular entry is Class I (6+) for 2028-29", "src": "donboscoschool.in"},
 "Don Bosco Liluah":{"classes": "NUR,LKG,UKG", "ukg": "Upper KG", "age": "Born 1 Oct 2021 – 30 Sep 2022 (Oct–Sep window)", "intake": "closed", "form": "Closed — 2027-28 Upper KG interaction 27 Aug 2026", "window": "Nursery, Lower KG and Upper KG admissions for 2027-28 ran in Aug 2026", "next": "Ask the office about vacancies", "src": "donboscoliluah.org/admission"},
 "Garden High School":{"classes": "NUR,LKG,UKG", "ukg": "UKG / KG (confirm name)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "vacancy", "form": "No published UKG intake", "window": "Main entry is at an earlier class; age-5 seats only if a child leaves", "next": "Email/call admissions now and again in Jan–Feb 2027 to ask for a UKG vacancy", "src": "Verify"},
-"Assembly of God Church School":{"classes": "NUR,LKG,UKG", "ukg": "UKG / KG (confirm name)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "vacancy", "form": "No published UKG intake", "window": "Main entry is at an earlier class; age-5 seats only if a child leaves", "next": "Email/call admissions now and again in Jan–Feb 2027 to ask for a UKG vacancy", "src": "Verify"},
+"Assembly of God Church School":{"classes": "NUR,LKG,UKG", "ukg": "KG (confirm it is the age-5 class)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "soon", "form": "Classes KG to IX: applications accepted in February, subject to vacancy", "window": "Next window: February 2027", "next": "Ask now about KG vacancies and the Special Unit; apply in February 2027", "src": "agcschools.edu.in/parkstreet/admission"},
 "DPS Newtown":{"classes": "NUR,LKG,UKG,C1", "ukg": "UKG (5+)", "age": "5+ as on 1 Apr 2027", "intake": "open", "form": "Admission going on (admissiontree)", "window": "Nursery 3+, LKG 4+, UKG 5+, Class I 6+ (as on 1 Apr); confirm UKG seats", "next": "Call 98306 88888; apply via admissiontree.in/schools/DPSNT", "src": "admissiontree.in/schools/DPSNT"},
 "DPS Megacity":{"classes": "NUR,LKG,UKG,C1", "ukg": "KG-II", "age": "Born 01/04/2021 – 31/03/2022", "intake": "open", "form": "Open 16 Jul 2026 – 31 Mar 2027", "window": "2027-28 open for Nursery–IX & XI; KG-II has a published admission syllabus (assessment)", "next": "Apply at admission.dpsmegacity.in; download the KG-II syllabus first", "src": "dpsmegacity.in/admissions"},
 "DPS Barasat":{"classes": "NUR,LKG,UKG", "ukg": "UKG", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "2027-28 UKG status not confirmed", "window": "Ran rolling Nursery–KG admissions (observation, no test) last cycle", "next": "Call the office and ask: is there a UKG intake for 2027-28, and how many seats?", "src": "dpsbarasat.com/admission"},
 "DPS Howrah":{"classes": "NUR,LKG,UKG", "ukg": "UKG", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "2027-28 UKG status not confirmed", "window": "No age-5 (UKG) notice found online", "next": "Call the office and ask: is there a UKG intake for 2027-28, and how many seats?", "src": "dpshowrah.in"},
 "DPS Joka":{"classes": "PN,NUR,LKG,UKG,C1", "ukg": "UKG", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "open", "form": "Forms Playgroup–IX from 16 Jul 2026 (online + office)", "window": "2027-28 fee structure published", "next": "Apply at dpsjoka.com", "src": "dpsjoka.com"},
 "DPS South Kolkata":{"classes": "NUR,LKG,UKG", "ukg": "UKG", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "2027-28 UKG status not confirmed", "window": "No age-5 (UKG) notice found online", "next": "Call the office and ask: is there a UKG intake for 2027-28, and how many seats?", "src": "dpsjoka.com"},
-"Indus Valley World School":{"classes": "NUR,LKG,UKG", "ukg": "UKG (confirm name)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "2027-28 UKG status not confirmed", "window": "No age-5 (UKG) notice found online", "next": "Call the office and ask: is there a UKG intake for 2027-28, and how many seats?", "src": "Verify"},
+"Indus Valley World School":{"classes": "NUR,LKG,UKG", "ukg": "Upper KG", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "open", "form": "2027-28 forms for Play Group to IX since 23 Jun 2026, online or at the campus", "window": "Upper KG is on the form; seats not confirmed. A few seats are reserved for children with special needs", "next": "Call +91 98301 66042 or email admissions@ivws.org and ask about a reserved Upper KG seat", "src": "ivwschool.com/faqs-for-cbse-admission"},
 "Orchids International School":{"classes": "PN,NUR,LKG,UKG,C1", "ukg": "UKG (K2)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "2027-28 UKG status not confirmed", "window": "Chain with rolling intake; confirm 2027-28 seats at the New Town / Joka branch", "next": "Call 9999431999", "src": "orchidsinternationalschool.com"},
 "Adamas International School":{"classes": "NUR,LKG,UKG", "ukg": "UKG (5+)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "2027-28 UKG status not confirmed", "window": "Admission period 'July onwards'; UKG fee schedule published", "next": "Call +91 83350 08844", "src": "adamasinternationalschool.com"},
 "Techno India Group Public School":{"classes": "PN,NUR,LKG,UKG,C1", "ukg": "Balvatika III / KG", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "2027-28 UKG status not confirmed", "window": "Bidhannagar branch lists UKG (KG) for 2027-28 on admission portals; another branch lists Balvatika III open 24 Aug 2026 – 31 Mar 2027", "next": "Call the office and ask: is there a UKG intake for 2027-28, and how many seats?", "src": "tigpublicschool.org"},
 "G.D. Goenka Public School":{"classes": "NUR,LKG,UKG,C1", "ukg": "UKG (Balvatika 3)", "age": "Born 1/4/2021 – 31/3/2022", "intake": "open", "form": "Online registration 2027-28 open (Nursery–IX, XI)", "window": "First-come-first-served for Balvatika, subject to seats; 7:30–11:30 am", "next": "Apply now at gdgkolkata.com", "src": "gdgkolkata.com/admission-guidelines"},
-"The Newtown School":{"classes": "NUR,LKG,UKG,C1", "ukg": "UKG", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "2027-28 UKG status not confirmed", "window": "UKG fee schedule published (₹2,000 registration, ₹1.25L admission); teacher assessment + parent interaction", "next": "Email admissions@ntskolkata.org", "src": "uniapply.com (fees)"},
+"The Newtown School":{"classes": "NUR,LKG,UKG,C1", "ukg": "UKG", "age": "5+ (born 1 Apr 2021 – 31 Mar 2022)", "intake": "open", "form": "School site: applications invited for Pre-Nursery to IX, including UKG", "window": "Online registration since 8 Jul 2026; assessment date allotted through the admission portal", "next": "Register online now and tell them about any support needs before the assessment", "src": "ntskolkata.org/admission/admission-details"},
 "St. Paul's Mission School":{"classes": "NUR,LKG,UKG", "ukg": "UKG / KG (confirm name)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "vacancy", "form": "No published UKG intake", "window": "Main entry is at an earlier class; age-5 seats only if a child leaves", "next": "Email/call admissions now and again in Jan–Feb 2027 to ask for a UKG vacancy", "src": "Verify"},
 "Frank Anthony Public School":{"classes": "NUR,LKG,UKG", "ukg": "UKG / KG (confirm name)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "vacancy", "form": "No published UKG intake", "window": "Main entry is at an earlier class; age-5 seats only if a child leaves", "next": "Email/call admissions now and again in Jan–Feb 2027 to ask for a UKG vacancy", "src": "Verify"},
 "Salt Lake School":{"classes": "NUR,LKG,UKG", "ukg": "UKG (confirm name)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "2027-28 UKG status not confirmed", "window": "No age-5 (UKG) notice found online", "next": "Call the office and ask: is there a UKG intake for 2027-28, and how many seats?", "src": "Verify"},
@@ -2582,11 +2649,11 @@ const DATES = {
 "DAV Public School (multiple)":{"classes": "NUR,LKG,UKG", "ukg": "UKG (confirm name)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "2027-28 UKG status not confirmed", "window": "No age-5 (UKG) notice found online", "next": "Call the office and ask: is there a UKG intake for 2027-28, and how many seats?", "src": "Verify"},
 "Bharatiya Vidya Bhavan":{"classes": "NUR,LKG,UKG", "ukg": "UKG (confirm name)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "2027-28 UKG status not confirmed", "window": "No age-5 (UKG) notice found online", "next": "Call the office and ask: is there a UKG intake for 2027-28, and how many seats?", "src": "Verify"},
 "Julien Day School":{"classes": "NUR,LKG,UKG", "ukg": "Kindergarten (after Upper Nursery)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "2027-28 UKG status not confirmed", "window": "The Elgin Road nursery branch lists 2027-28 Kindergarten open 1 Sep 2026 – 31 Aug 2027; confirm Ganganagar", "next": "Call the office and ask: is there a UKG intake for 2027-28, and how many seats?", "src": "admissiontree.in"},
-"Adamas World School":{"classes": "NUR,LKG,UKG", "ukg": "UKG (confirm name)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "2027-28 UKG status not confirmed", "window": "No age-5 (UKG) notice found online", "next": "Call the office and ask: is there a UKG intake for 2027-28, and how many seats?", "src": "Verify"},
+"Adamas World School":{"classes": "NUR,LKG,UKG", "ukg": "UKG", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "Register, submit application, test or interaction, offer letter, then payment", "window": "A portal lists UKG 2027-28 with a 31 Dec 2026 closing date, but it shows that date for many schools, so confirm it", "next": "Call +91 84799 18043 and ask how the admission step is adapted for UKG", "src": "adamasworldschool.org/cbse/admission; ezyschooling.com"},
 "St. Augustine's Shyamnagar":{"classes": "NUR,LKG,UKG", "ukg": "UKG (confirm name)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "2027-28 UKG status not confirmed", "window": "No age-5 (UKG) notice found online", "next": "Call the office and ask: is there a UKG intake for 2027-28, and how many seats?", "src": "Verify"},
-"Bodhicariya Senior Secondary":{"classes": "NUR,LKG,UKG", "ukg": "UKG (confirm name)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "2027-28 UKG status not confirmed", "window": "No age-5 (UKG) notice found online", "next": "Call the office and ask: is there a UKG intake for 2027-28, and how many seats?", "src": "Verify"},
+"Bodhicariya Senior Secondary":{"classes": "NUR,LKG,UKG", "ukg": "UKG (confirm name)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "A directory says 2027-28 admissions are open", "window": "Confirm UKG with the school", "next": "Call the office and ask: is there a UKG intake for 2027-28, and how many seats?", "src": "schooldekho.org"},
 "Adamas International (IB wing)":{"classes": "NUR,LKG,UKG", "ukg": "UKG (confirm name)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "2027-28 UKG status not confirmed", "window": "No age-5 (UKG) notice found online", "next": "Call the office and ask: is there a UKG intake for 2027-28, and how many seats?", "src": "Verify"},
-"The Cambridge School Kolkata":{"classes": "NUR,LKG,UKG", "ukg": "UKG (confirm name)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "2027-28 UKG status not confirmed", "window": "No age-5 (UKG) notice found online", "next": "Call the office and ask: is there a UKG intake for 2027-28, and how many seats?", "src": "Verify"},
+"The Cambridge School Kolkata":{"classes": "NUR,LKG,UKG", "ukg": "UKG (confirm name)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "open", "form": "School site: admission open 2027-28, Nursery to Class 12", "window": "KG seats not stated separately", "next": "Enquire through the 2027-28 page and confirm KG seats", "src": "thecambridgeschool.ac.in/igcse-admission-2027-28"},
 "Mount Litera Zee School":{"classes": "NUR,LKG,UKG", "ukg": "UKG (confirm name)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "2027-28 UKG status not confirmed", "window": "No age-5 (UKG) notice found online", "next": "Call the office and ask: is there a UKG intake for 2027-28, and how many seats?", "src": "Verify"},
 "Delhi World Public School":{"classes": "NUR,LKG,UKG", "ukg": "UKG (confirm name)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "2027-28 UKG status not confirmed", "window": "No age-5 (UKG) notice found online", "next": "Call the office and ask: is there a UKG intake for 2027-28, and how many seats?", "src": "Verify"},
 "La Martiniere for Boys":{"classes": "NUR,UKG", "ukg": "KG / Prep (confirm name)", "age": "Calendar-year cohorts (Lower Nursery 2026-27 = born Jan–Dec 2023), so the age-5 class for 2027-28 ≈ born Jan–Dec 2022", "intake": "vacancy", "form": "Formal intake only at Lower Nursery (July)", "window": "Other classes: email request with birth certificate, last report card and parents' bio-data", "next": "Email the school now asking for a 2027-28 vacancy", "src": "lamartiniere.co"},
@@ -2601,7 +2668,7 @@ const DATES = {
 "Loreto Day School Bowbazar":{"classes": "NUR,UKG", "ukg": "KG", "age": "KG = born 1 Apr 2021 – 31 Mar 2022", "intake": "verify", "form": "2027-28 UKG status not confirmed", "window": "Online registration page for 2027-28 lists KG (born 1 Apr 2021 – 31 Mar 2022); check whether it is open", "next": "Call the office and ask: is there a UKG intake for 2027-28, and how many seats?", "src": "loretosealdah.org"},
 "Auxilium Convent":{"classes": "NUR,LKG,UKG", "ukg": "UKG (confirm name)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "2027-28 UKG status not confirmed", "window": "No age-5 (UKG) notice found online", "next": "Call the office and ask: is there a UKG intake for 2027-28, and how many seats?", "src": "Verify"},
 "Ruby Park Public School":{"classes": "NUR,LKG,UKG,C1", "ukg": "UKG", "age": "Born 01/04/2021 – 31/03/2022 (as on 31 Mar 2027)", "intake": "open", "form": "Open — Nursery I–IX, XI (notice updated Dec 2026)", "window": "UKG selection by interaction only; registration fee ₹2,000", "next": "Apply at admission.rubypark.com; queries 86876 00600", "src": "rubypark.com/notice-for-admissions"},
-"Narayana School Newtown":{"classes": "NUR,LKG,UKG", "ukg": "UKG (eKidz: Nursery–UKG)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "2027-28 UKG status not confirmed", "window": "2027-28 admission enquiry form is live on the campus page; eKidz programme covers Nursery to UKG", "next": "Call the office and ask: is there a UKG intake for 2027-28, and how many seats?", "src": "narayanaschools.in/west-bengal/new-town"},
+"Narayana School Newtown":{"classes": "NUR,LKG,UKG", "ukg": "UKG (eKidz: Nursery–UKG)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "open", "form": "School site: admission open for 2027-28 at New Town", "window": "Nursery to UKG runs as eKidz; confirm UKG seats", "next": "Call the office and ask: is there a UKG intake for 2027-28, and how many seats?", "src": "narayanainternationalschool.net"},
 "Saini International School":{"classes": "NUR,LKG,UKG", "ukg": "UKG (confirm name)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "2027-28 UKG status not confirmed", "window": "No age-5 (UKG) notice found online", "next": "Call the office and ask: is there a UKG intake for 2027-28, and how many seats?", "src": "Verify"},
 "Greenfield Academy":{"classes": "NUR,LKG,UKG", "ukg": "UKG (confirm name)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "2027-28 UKG status not confirmed", "window": "No age-5 (UKG) notice found online", "next": "Call the office and ask: is there a UKG intake for 2027-28, and how many seats?", "src": "Verify"},
 "Central Model School":{"classes": "NUR,LKG,UKG,C1", "ukg": "Age-5 class (confirm name, after Prep II)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "open", "form": "Open 1 Jul 2026 – 31 Mar 2027 (admissiontree)", "window": "2027-28 listing includes the born-2021-22 class", "next": "Apply via admissiontree.in", "src": "admissiontree.in/school-details/central-model-school-barrackpore"},
@@ -2622,10 +2689,10 @@ const DATES = {
 "Calcutta Public School (Bidhan Park)":{"classes": "NUR,LKG,UKG,C1", "ukg": "Upper KG", "age": "5+ on 1 Apr 2027 (UKG born on or before 1 Apr 2022)", "intake": "open", "form": "Admission going on (admissiontree), incl. Upper KG", "window": "Group says Oct–Dec 2026 is the peak application window; results Jan–Feb 2027", "next": "Apply via admissiontree.in; ask about the Inclusive Unit seats (+91 92300 22011)", "src": "admissiontree.in/schools/calcutta-public-school-bidhan-park"},
 "Calcutta Public School (Kalikapur)":{"classes": "NUR,LKG,UKG,C1", "ukg": "UKG", "age": "5+ on 1 Apr 2027 (born on or before 1 Apr 2022)", "intake": "verify", "form": "Group timeline: applications Oct–Dec 2026", "window": "UKG is listed in the group's 2027-28 age table; confirm Kalikapur seats", "next": "Call +91 74394 98617 / email administration@calcuttapublicschool.org.in", "src": "calcuttapublicschools.com (2027-28 age guide)"},
 "Calcutta Public School (Baguiati)":{"classes": "PN,NUR,LKG,UKG,C1", "ukg": "UKG (confirm)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "2027-28 UKG status not confirmed", "window": "Pre-Nursery to Class 12; separate from the 3-campus Calcutta Public Schools group", "next": "Call the office and ask about a 2027-28 UKG intake", "src": "calcuttapublicschool.in"},
-"Akshar School":{"classes": "NUR,LKG,UKG,C1", "ukg": "KG 2 (KG 1 is 4+)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "admissiontree shows admissions closed", "window": "Inclusive school — admission is usually by meeting the child and parents", "next": "Call or email the school directly about a 2027-28 KG 2 seat", "src": "admissiontree.in/schools/AKS"},
-"Bloomingdale Academy High School":{"classes": "NUR,UKG,C1", "ukg": "UKG (KG)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "UKG (KG) listed on admission portals", "window": "Small inclusive school; ask about shadow-teacher support and cost", "next": "Call the school and book a visit", "src": "ezyschooling.com (listing)"},
+"Akshar School":{"classes": "NUR,LKG,UKG,C1", "ukg": "KG 2 (KG 1 is 4+)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "Apply in person or through the school's site", "window": "A portal lists UKG 2027-28 with a 31 Dec 2026 closing date, but it shows that date for many schools, so confirm it. Another portal shows closed", "next": "Call 033 2449 2810 / 2449 3851 or email aksharschool@yahoo.com. Bring any special-needs reports", "src": "ezyschooling.com; edoovi.com"},
+"Bloomingdale Academy High School":{"classes": "NUR,UKG,C1", "ukg": "UKG (KG)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "UKG steps: application form, then document check. No written test listed", "window": "A portal lists UKG 2027-28 with a 31 Dec 2026 closing date, but it shows that date for many schools, so confirm it", "next": "Call the school and book a visit", "src": "myschoolscout.in; ezyschooling.com"},
 "Hariyana Vidya Mandir":{"classes": "NUR,LKG,UKG", "ukg": "UKG (not listed for intake)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "vacancy", "form": "2027-28 Nursery & LKG open 17 Nov 2026 – 31 Jan 2027 (both shifts)", "window": "No UKG row in the 2027-28 admission table", "next": "Ask the office about a UKG vacancy; documents include the last report card", "src": "admissiontree.in/schools/HVM"},
-"Apeejay School Salt Lake":{"classes": "NUR,LKG,UKG,C1", "ukg": "UKG", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "UKG 2027-28 listed for enquiry on portals; one portal says not open yet", "window": "Confirm with the school", "next": "Email admissions@apeejayschool.com", "src": "saltlake.apeejayschool.in"},
+"Apeejay School Salt Lake":{"classes": "NUR,LKG,UKG,C1", "ukg": "UKG", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "vacancy", "form": "Main entry is LKG; other classes depend on vacancy. Activities with the child and a group discussion with parents", "window": "A portal lists UKG 2027-28 with a 31 Dec 2026 closing date, but it shows that date for many schools, so confirm it", "next": "Call +91 33 2321 5151 or email admissions@apeejayschool.com and ask about a UKG vacancy and special-education support", "src": "ezyschooling.com; apeejayschool.in/saltlake"},
 "Salt Lake Point School":{"classes": "NUR,LKG,UKG,C1", "ukg": "UKG (confirm)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "2027-28 UKG status not confirmed", "window": "Nursery to Class 12; portals list UKG", "next": "Call the office and ask about a 2027-28 UKG intake", "src": "Verify"},
 "St. Joan's School":{"classes": "PN,NUR,UKG,C1", "ukg": "KG (after Lower/Upper Nursery)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "open", "form": "2027-28 online registration on the school's portal (stjoans.entab.info), open in Dec 2026", "window": "Online form + documents (PDFs under 200 KB), then interaction", "next": "Register on stjoans.entab.info; download the KG medical form from stjoans.edu.in", "src": "stjoans.edu.in"},
 "Birla Bharati":{"classes": "NUR,LKG,UKG,C1", "ukg": "UKG", "age": "Born 01/04/2021 – 31/03/2022 (as on 31 Mar 2027)", "intake": "open", "form": "Open — 2027-28 applications Nursery–IX, forms from 15 Jul 2026", "window": "Online admission form on the school site", "next": "Apply at birlabharati.org/admission/online-admission", "src": "birlabharati.org/admission/online-admission"},
@@ -2633,6 +2700,17 @@ const DATES = {
 "Bhavan's Gangabux Kanoria Vidyamandir":{"classes": "C1", "ukg": "None — entry is Class 1", "age": "Class 1 needs 6+", "intake": "na", "form": "Class 1 entry (6+)", "window": "Not an option at age 5", "next": "Plan for Class 1 in 2028-29", "src": "bhavansgkvidyamandir.edu.in"},
 "G.D. Birla Centre for Education":{"classes": "PN,NUR,UKG,C1", "ukg": "KG (5+)", "age": "5+ by the start of the session", "intake": "verify", "form": "School page says admissions open for LKG, KG, Class 1 and Class 11", "window": "Online forms; check cut-off dates in the official guidelines", "next": "Check ashokhall.org/gd-birla/admissions and confirm co-ed status", "src": "ashokhall.org/gd-birla/admissions"},
 "Sudhir Memorial Institute":{"classes": "NUR,LKG,UKG,C1", "ukg": "UKG", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "UKG listed on portals", "window": "Pre-school admission form on the school site", "next": "Call the Madhyamgram campus", "src": "sudhirmemorialinstitute.com"},
+"Aditya Academy Senior Secondary (Dum Dum)":{"classes": "NUR,LKG,UKG,C1", "ukg": "UKG (KG)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "open", "form": "Group site: admission open for Nursery to IX and XI, 2027-28", "window": "One portal shows this campus as closed, so confirm KG seats", "next": "Call +91 83369 98663 or email info@adityaacademyseniorsecondary.com", "src": "adityaacademygroupofschools.com"},
+"Aditya Academy Secondary (Barasat)":{"classes": "NUR,LKG,UKG,C1", "ukg": "UKG", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "open", "form": "Group site: admission open for Nursery to IX and XI, 2027-28", "window": "UKG 2027-28 also listed on an admissions portal", "next": "Contact the Barasat campus through the group site", "src": "adityaacademygroupofschools.com; ezyschooling.com"},
+"Aditya Academy (Rajarhat)":{"classes": "NUR,LKG,UKG,C1", "ukg": "UKG (confirm name)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "open", "form": "Group site: admission open for Nursery to IX and XI, 2027-28", "window": "Confirm which classes the Rajarhat campus runs", "next": "Contact the Rajarhat campus through the group site", "src": "adityaacademygroupofschools.com"},
+"Newtown Daycare (inclusive preschool)":{"classes": "PN,NUR", "ukg": "None — ages 1.8 to 5", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "na", "form": "Preschool up to age 5", "window": "Not a UKG option for 2027-28 once a child is past 5", "next": "Ask about support sessions alongside a mainstream school", "src": "newtowndaycare.com"},
+"Tulipians Academy":{"classes": "NUR,LKG,UKG", "ukg": "Confirm whether it has a KG class", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "2027-28 status not confirmed", "window": "No admission notice found", "next": "Find the school's own contact and ask about an age-5 class", "src": "indeed.com (job advert)"},
+"IEM Public School":{"classes": "NUR,LKG,UKG,C1", "ukg": "UKG (confirm name)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "open", "form": "Admissions open for 2027-28 at Salt Lake, New Town, Megacity and North Kolkata", "window": "Confirm KG seats at the campus you want", "next": "Enquire at iemps.edu.in", "src": "iemps.edu.in"},
+"Nopany High":{"classes": "NUR,LKG,UKG,C1", "ukg": "KG (confirm name)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "A directory says 2027-28 admissions are open", "window": "Confirm KG seats with the school", "next": "Call the school", "src": "schooldekho.org"},
+"Salt Lake Shiksha Niketan":{"classes": "LKG,UKG,C1", "ukg": "UKG (confirm name)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "2027-28 UKG status not confirmed", "window": "No age-5 notice found", "next": "Call the school and ask about UKG seats", "src": "saltlakeshikshaniketan.org"},
+"National English School (Rajarhat)":{"classes": "NUR,LKG,UKG,C1", "ukg": "UKG (confirm name)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "A directory says admissions are open", "window": "Session not stated", "next": "Call the Rajarhat campus", "src": "schoolsuniverse.com"},
+"St. Joan's School Newtown":{"classes": "NUR,LKG,UKG,C1", "ukg": "UKG (confirm name)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "A directory shows 2027-28 as open", "window": "Confirm board and KG seats with the school", "next": "Call the Narayanpur campus", "src": "topschools.in"},
+"Sri Aurobindo Institute of Education":{"classes": "NUR,LKG,UKG,C1", "ukg": "KG (confirm name)", "age": "5+ on 31 Mar 2027 (born 1 Apr 2021 – 31 Mar 2022) — confirm with school", "intake": "verify", "form": "2027-28 UKG status not confirmed", "window": "No age-5 notice found", "next": "Call the school and ask about KG seats", "src": "Verify"},
 };
 const DEFAULT_DATES = {classes:"Verify",ukg:"UKG (confirm name)",age:"5+ on 31 Mar 2027 — confirm",intake:"verify",form:"2027-28 UKG status not confirmed",window:"No age-5 notice found online",next:"Call the office and ask about a 2027-28 UKG intake",src:""};
 const INTAKE_META = {
@@ -2864,7 +2942,7 @@ const PER_PAGE=15;
 let page=1, filtered=[], sortKey='se', sortDir=-1;
 const admVal={High:3,Medium:2,Low:1};
 
-function stars(n){return '★'.repeat(n)+'☆'.repeat(5-n);}
+function stars(n){if(!n)return 'Not rated';return '★'.repeat(n)+'☆'.repeat(5-n);}
 function senBadge(v){
   const c=v>=4?'var(--green)':v>=2?'var(--amber)':'var(--red)';
   const bg=v>=4?'var(--green-bg)':v>=2?'var(--amber-bg)':'var(--red-bg)';
@@ -3460,11 +3538,15 @@ function applyFilters(){
   const fi=document.getElementById('fIntake').value;
   const so=document.getElementById('fSort').value;
 
+  // Exact text match first; typo-tolerant matching only when nothing matches exactly
+  const exactName = q ? S.some(s=>s.n.toLowerCase()===q) : false;
+  const exactAny = q ? S.some(s=>(s.n+' '+s.a+' '+s.b).toLowerCase().includes(q)) : false;
   filtered=S.filter(s=>{
+    if(exactName && s.n.toLowerCase()!==q) return false;
     const rv = REVIEWS[s.n] || {};
     const rvText = (rv.t||'')+(rv.i||'')+(rv.s||'')+(rv.p||'')+(rv.f||'')+(rv.e||'')+(rv.sf||'');
     const txt=(s.n+' '+s.a+' '+s.b+' '+s.t+' '+s.no+' '+rvText).toLowerCase();
-    if(q&&!fuzzyMatch(q,txt)) return false;
+    if(q&&!(exactAny ? txt.includes(q) : fuzzyMatch(q,txt))) return false;
     if(fb){
       if(fb==='CBSE'&&!s.b.includes('CBSE')) return false;
       if(fb==='CISCE'&&!s.b.includes('CISCE')&&!s.b.includes('ICSE')) return false;
@@ -4119,7 +4201,7 @@ function generateVisitChecklist(){
 
   out.innerHTML = `<div class="visit-output">
     <h3>🏫 Visit Checklist: ${name}</h3>
-    <div class="visit-meta">${s.a} · ${s.b} · ${s.t} · SEN: ${s.se}/5 · Academic: ${s.ac}/5 · Phone: ${s.ph||'Verify'}</div>
+    <div class="visit-meta">${s.a} · ${s.b} · ${s.t} · SEN: ${s.se}/5 · Academic: ${s.ac?s.ac+"/5":"not rated"} · Phone: ${s.ph||'Verify'}</div>
 
     <div class="visit-section">
       <h5>📄 Documents to Carry</h5>
