@@ -2929,6 +2929,26 @@ document.getElementById('noteModal').addEventListener('click',function(e){if(e.t
 document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
 
 // === TABLE RENDERING ===
+// Typo-tolerant search: ignores punctuation and doubled letters (appeejay = apeejay),
+// and lets each word of the query be one letter off (xaviers ~ xavier's, lareto ~ loreto).
+function normWord(w){ return w.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]/g,'').replace(/(.)\1+/g,'$1'); }
+function editDist1(a,b){
+  if(Math.abs(a.length-b.length)>1) return false;
+  let i=0,j=0,diff=0;
+  while(i<a.length&&j<b.length){
+    if(a[i]===b[j]){i++;j++;continue;}
+    if(++diff>1) return false;
+    if(a.length>b.length) i++; else if(b.length>a.length) j++; else {i++;j++;}
+  }
+  return diff+(a.length-i)+(b.length-j)<=1;
+}
+function fuzzyMatch(q,txt){
+  if(txt.includes(q)) return true;
+  const words = txt.split(/[\s,()\/·\-–—.]+/).map(normWord).filter(Boolean);
+  const joined = words.join('');
+  return q.split(/\s+/).map(normWord).filter(Boolean).every(t =>
+    joined.includes(t) || (t.length>=4 && words.some(w => w.startsWith(t.slice(0,-1)) || editDist1(t,w) || (w.length>t.length && editDist1(t,w.slice(0,t.length))))));
+}
 function applyFilters(){
   const q=document.getElementById('tSearch').value.toLowerCase();
   const fb=document.getElementById('fBoard').value;
@@ -2943,7 +2963,7 @@ function applyFilters(){
     const rv = REVIEWS[s.n] || {};
     const rvText = (rv.t||'')+(rv.i||'')+(rv.s||'')+(rv.p||'')+(rv.f||'')+(rv.e||'')+(rv.sf||'');
     const txt=(s.n+' '+s.a+' '+s.b+' '+s.t+' '+s.no+' '+rvText).toLowerCase();
-    if(q&&!txt.includes(q)) return false;
+    if(q&&!fuzzyMatch(q,txt)) return false;
     if(fb){
       if(fb==='CBSE'&&!s.b.includes('CBSE')) return false;
       if(fb==='CISCE'&&!s.b.includes('CISCE')&&!s.b.includes('ICSE')) return false;
